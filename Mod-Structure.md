@@ -8,13 +8,13 @@ Every mod lives in its own subfolder under `Robotopia/Mods/`.
 
 ```
 Robotopia/Mods/YourModId/
-├── manifest.json            Mod metadata (optional)
+├── manifest.json            Mod metadata (Recommended)
 ├── assets/
 │   └── bundles/
 │       └── yourmod.bundle   AssetBundle files (loaded via code)
 ├── prompts/
-│   └── personality.txt      TextAsset overrides (optional)
-├── YourMod.dll              Your mod assembly (optional)
+│   └── personality.txt      Prompt overrides (optional)
+├── YourMod.dll              Your mod assembly (Required for advanced mods)
 ├── config.json              Any files you want at root
 └── README.md                etc.
 ```
