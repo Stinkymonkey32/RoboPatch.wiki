@@ -37,7 +37,7 @@ Create a new C# class library project, reference `RoboPatch.API.dll`:
 using RoboPatch;
 using UnityEngine;
 
-public class MyFirstMod : IModPlugin
+public class MyFirstMod : IMod
 {
     private IModContext _ctx;
 
@@ -66,6 +66,6 @@ Build your project, drop the DLL into `Robotopia/Mods/MyFirstMod/`, launch the g
 ## What Next?
 
 - [Mod Structure](Mod-Structure) — folder layout, manifest.json fields
-- [Mod API Reference](Mod-API-Reference) — all IModPlugin + IModContext methods
+- [Mod API Reference](Mod-API-Reference) — all IMod + IModContext methods
 - [Asset Bundle Guide](Asset-Bundle-Guide) — adding 3D models and prefabs
 - [Prompt System](Prompt-System) — overriding AI behavior
