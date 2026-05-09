@@ -36,7 +36,6 @@ Example:
 {
   "name": "MyMod",
   "version": "1.0.0",
-  "scriptClass": "MyMod.Main"
 }
 ```
 ## assets/bundles/
