@@ -16,4 +16,6 @@ RoboPatch is a custom asset framework for *Robotopia* that lets you inject and r
 | [Troubleshooting](Troubleshooting) | Common issues and fixes |
 | [Roadmap](Roadmap) | Current limitations and planned features |
 
+Note: In C#, interface names are typically prefixed with I. The Mod interface is therefore named IMod to follow standard convention. Hope that clears up any confusion.
+
 ---
