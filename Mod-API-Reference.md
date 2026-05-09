@@ -59,6 +59,13 @@ Passed to `OnLoad()`. Your window into RoboPatch.
 |---|---|
 | `ReadAllText(string relativePath)` | Read any file from your mod root. Returns `null` if missing. |
 
+### Prompt Override Methods
+
+| Method | Description |
+|---|---|
+| `OverridePrompt(string key, string text)` | Override a TextAsset by name. Only use if you know what you're doing — prompt TextAssets often contain code/logic. |
+| `TryGetPromptOverride(string key, out string text)` | Check if a prompt override exists for the given key. Returns `true` and sets `text` if found. |
+
 ### Logging
 
 | Method | Description |
@@ -66,10 +73,3 @@ Passed to `OnLoad()`. Your window into RoboPatch.
 | `LogInfo(string)` | Info message to BepInEx console |
 | `LogWarning(string)` | Warning message |
 | `LogError(string)` | Error message |
-
-### Prompt Methods
-
-| Method | Description |
-|---|---|
-| `OverridePrompt(string key, string text)` | Override a TextAsset by name |
-| `TryGetPromptOverride(string key, out string text)` | Check if an override exists |
