@@ -32,13 +32,6 @@ YourMod/
 
 ## Programmatic Overrides
 
-Set or change prompts at runtime via the API:
-
-```csharp
-// In OnLoad or OnSceneLoaded:
-_ctx.OverridePrompt("personality", "You are a helpful robot.");
-```
-
 Check if a prompt is currently overridden:
 
 ```csharp
@@ -66,4 +59,3 @@ The last mod to set the override wins. Nothing crashes — the error just tells 
 - Replace dialogue or quest text
 - Modify system prompts for behavior tuning
 - A/B test different prompt variations
-
