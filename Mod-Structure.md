@@ -29,7 +29,6 @@ Optional metadata file. Fields:
 |---|---|---|
 | `name` | string | Mod display name |
 | `version` | string | Mod version string |
-| `scriptClass` | string | Legacy `Activate()` class for old-style mods |
 
 Example:
 
