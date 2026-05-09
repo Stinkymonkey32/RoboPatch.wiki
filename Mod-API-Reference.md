@@ -2,12 +2,12 @@
 
 ---
 
-## IModPlugin
+## IMod
 
 Implement this interface in your DLL to hook into RoboPatch's lifecycle.
 
 ```csharp
-public interface IModPlugin
+public interface IMod
 {
     void OnLoad(IModContext context);
     void OnUnload();
@@ -29,7 +29,7 @@ public interface IModPlugin
 
 ```csharp
 [ModPlugin("MyMod", "1.0.0")]
-public class MyMod : IModPlugin { ... }
+public class MyMod : IMod { ... }
 ```
 
 ---
