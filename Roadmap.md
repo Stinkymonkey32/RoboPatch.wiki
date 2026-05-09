@@ -27,7 +27,7 @@ Detect when mod files change on disk, reload bundles and DLLs without restarting
 Let mods declare dependencies in `manifest.json` and order loading automatically.
 
 ### Cross-Mod API
-Add `IModContext.FindMod(string name)` so mods can discover and interact with each other.
+Add `api.FindMod(string name)` so mods can discover and interact with each other.
 
 ### Enable/Disable Menu
 In-game menu to toggle individual mods on and off.
