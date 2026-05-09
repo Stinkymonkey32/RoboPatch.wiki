@@ -39,17 +39,17 @@ using UnityEngine;
 
 public class MyFirstMod : IMod
 {
-    private IModContext _ctx;
+    private IModContext api;
 
-    public void OnLoad(IModContext ctx)
+    public void OnLoad(IModContext api)
     {
-        _ctx = ctx;
-        _ctx.LogInfo("Hello from MyFirstMod!");
+        api = api;
+        api.LogInfo("Hello from MyFirstMod!");
     }
 
     public void OnSceneLoaded(string scene)
     {
-        _ctx.LogInfo($"Entered scene: {scene}");
+        api.LogInfo($"Entered scene: {scene}");
     }
 
     public void OnUnload() { }
