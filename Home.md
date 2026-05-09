@@ -17,13 +17,3 @@ RoboPatch is a custom asset framework for *Robotopia* that lets you inject and r
 | [Roadmap](Roadmap) | Current limitations and planned features |
 
 ---
-
-## The Short Version
-
-```
-Robotopia/Mods/YourMod/
-├── manifest.json              metadata (optional)
-├── assets/bundles/*.bundle    asset bundles (loaded via code)
-├── prompts/*.txt              text overrides (auto-loaded)
-└── YourMod.dll                your plugin (auto-discovered)
-```
