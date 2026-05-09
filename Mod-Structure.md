@@ -40,11 +40,6 @@ Example:
   "scriptClass": "MyMod.Main"
 }
 ```
-
-No spawn rules in JSON — handle spawning in code via `OnSceneLoaded`.
-
----
-
 ## assets/bundles/
 
 Place `*.bundle` files here. They are NOT loaded automatically — your mod must call `api.LoadBundles()` in `OnLoad()` to load them.
