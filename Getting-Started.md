@@ -6,8 +6,8 @@ A quick walkthrough to install RoboPatch and create your first mod.
 
 ## Install RoboPatch
 
-1. Download the latest `RoboPatch.dll` from [Releases](https://github.com/yourusername/RoboPatch/releases)
-2. Copy it into `Robotopia/BepInEx/plugins/`
+1. Download the latest `RoboPatch.zip` from [Releases](https://github.com/yourusername/RoboPatch/releases)
+2. Copy the contents of the folder into the root of the Robotopia folder, make sure it's not the folder itself otherwise Robopatch won't work.
 3. Launch the game once — RoboPatch creates the `Mods/` folder automatically
 
 ## Create Your First Mod
